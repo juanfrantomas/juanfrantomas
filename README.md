@@ -37,7 +37,7 @@ Full-stack engineer with **6+ years** building end-to-end web products in **Type
 
 ---
 
-## 🧪 Selected Projects
+## 🧪 Projects
 - ♻️ **ERP for Recycling Company (Next.js)** — End-to-end system to manage recycled plastic material **from purchase and processing to final sales**; inventory tracking, supplier orders, and reporting dashboards.  
 - 🏥 **Rehabilitation Equipment Rental (React.js + NestJS)** — Platform for the **full rental lifecycle**: catalog, booking, payments, device assignment & tracking, and admin tools.  
   - 🔐 **Security:** **JWT/OAuth2** authentication, RBAC, input validation, audit logging.  
